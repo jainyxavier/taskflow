@@ -2,10 +2,11 @@ import { getInitials } from "../utils/getInitials";
 
 type AvatarProps = {
     name: string;
-    size?: "sm" | "md";
+    size?: "xs" | "sm" | "md";
 };
 
 const sizeClasses = {
+    xs: "size-6 text-[10px]",
     sm: "size-8 text-xs",
     md: "size-10 text-sm",
 };
