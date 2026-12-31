@@ -72,19 +72,14 @@ export default function ProjectMembers() {
     return (
         <section className="flex flex-col gap-5">
             <header className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                <div>
-                    <h1 className="text-2xl font-bold text-[#111827] sm:text-3xl">
-                        Membros do Projeto
-                    </h1>
-                    <p className="mt-1 text-sm text-[#6B7280] sm:text-base">
-                        {members.length}{" "}
-                        {members.length === 1 ? "membro" : "membros"}
-                    </p>
-                </div>
+                <p className="text-sm text-[#6B7280] sm:text-base">
+                    {members.length}{" "}
+                    {members.length === 1 ? "membro" : "membros"} no projeto
+                </p>
 
                 {canManageMembers && (
                     <Button
-                        className="h-11 w-full px-4 py-0 text-sm sm:w-auto sm:text-sm"
+                        className="h-11 w-full shrink-0 px-4 py-0 text-sm sm:w-auto sm:text-sm"
                         onClick={() => setIsAddModalOpen(true)}
                         aria-label="Adicionar Membro"
                     >

@@ -28,7 +28,7 @@ export default function App() {
                         <Route path="/" element={<Navigate to="/projects" replace />} />
                         <Route path="/projects" element={<Projects />} />
                         <Route path="/projects/:projectId" element={<ProjectLayout />}>
-                            <Route index element={<Navigate to="overview" replace />} />
+                            <Route index element={<Navigate to="board" replace />} />
                             <Route path="overview" element={<ProjectOverview />} />
                             <Route path="board" element={<ProjectBoard />} />
                             <Route path="backlog" element={<ProjectBacklog />} />
